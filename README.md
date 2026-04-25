@@ -1,4 +1,4 @@
-# azzuro
+# azzurro
 
 Rust parsing library for the [ZCS Azzurro Portal](https://azzurroportal.com) API.
 
@@ -16,7 +16,7 @@ This crate handles **JSON serialization/deserialization only** — HTTP transpor
 
 ```toml
 [dependencies]
-azzuro = "0.1"
+azzurro = "0.1"
 serde_json = "1"   # for serialization
 ```
 
@@ -25,7 +25,7 @@ serde_json = "1"   # for serialization
 ### Building a request
 
 ```rust
-use azzuro::{HistoricRequest, RealtimeRequest, DeviceAlarmRequest};
+use azzurro::{HistoricRequest, RealtimeRequest, DeviceAlarmRequest};
 
 // Historic: query a 24-hour window
 let req = HistoricRequest::new(
@@ -55,7 +55,7 @@ Authorization: Zcs <token>
 ### Parsing a response
 
 ```rust
-use azzuro::HistoricResponse;
+use azzurro::HistoricResponse;
 
 let resp: HistoricResponse = serde_json::from_str(&response_body)?;
 for device_map in &resp.historic_data.params.value {
@@ -130,7 +130,7 @@ Same fields as `historicData` (scalar values, not arrays), plus:
 All requests default to `RequiredValues::All` (`"*"`), which asks the API to return every field the device supports. To request a subset, set `required_values` directly:
 
 ```rust
-use azzuro::{RealtimeRequest, RequiredValues};
+use azzurro::{RealtimeRequest, RequiredValues};
 
 let mut req = RealtimeRequest::new(vec!["ZA1ES111H1C029".into()]);
 req.realtime_data.params.required_values =

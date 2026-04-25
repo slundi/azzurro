@@ -1,4 +1,4 @@
-//! Azzuro — Rust parsing library for the ZCS Azzurro Portal API.
+//! azzurro — Rust parsing library for the ZCS Azzurro Portal API.
 //!
 //! Provides request builders and response types for the three API endpoints:
 //! [`historicData`](HistoricRequest), [`realtimeData`](RealtimeRequest), and

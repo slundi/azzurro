@@ -1,17 +1,17 @@
 [package]
-name = "azzuro"
+name = "azzurro"
 authors = ["Sébastien LUNDI"]
 description = "Rust parsing library for the ZCS Azzurro Portal API — retrieve solar production, battery, and energy consumption data"
 readme = "README.md"
 license = "MIT"
-repository = "https://codeberg.org/slundi/azzuro"
+repository = "https://codeberg.org/slundi/azzurro"
 keywords = ["solar", "battery", "energy", "zcs", "azzurro"]
 categories = ["api-bindings"]
 version = "0.1.0"
 edition = "2024"
 
 [lib]
-name = "azzuro"
+name = "azzurro"
 path = "src/lib.rs"
 
 [package.metadata.docs.rs]

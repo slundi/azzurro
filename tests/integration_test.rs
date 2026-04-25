@@ -1,4 +1,4 @@
-use azzuro::{
+use azzurro::{
     DeviceAlarmRequest, DeviceAlarmResponse, HistoricRequest, HistoricResponse, RequiredValues,
     RealtimeRequest, RealtimeResponse,
 };
