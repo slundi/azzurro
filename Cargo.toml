@@ -1,32 +1,22 @@
 [package]
-name = "MY_PROJECT"
+name = "azzuro"
 authors = ["Sébastien LUNDI"]
-description = "SHORT DESCRIPTION"
+description = "Rust parsing library for the ZCS Azzurro Portal API — retrieve solar production, battery, and energy consumption data"
 readme = "README.md"
-license = "Apache-2.0"
-repository = "https://codeberg.org/slundi/MY_PROJECT"
-keywords = []
-categories = []
+license = "MIT"
+repository = "https://codeberg.org/slundi/azzuro"
+keywords = ["solar", "battery", "energy", "zcs", "azzurro"]
+categories = ["api-bindings"]
 version = "0.1.0"
 edition = "2024"
 
-# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
-
-# [lib]
-# name = "MY_PROJECT"
-# path = "src/lib.rs"
-
-# [[bin]]
-# name = "MY_PROJECT"
-# path = "src/main.rs"
+[lib]
+name = "azzuro"
+path = "src/lib.rs"
 
 [package.metadata.docs.rs]
 targets = [
     "x86_64-unknown-linux-gnu",
-    # "x86_64-apple-darwin",
-    # "x86_64-pc-windows-msvc",
-    # "i686-unknown-linux-gnu",
-    # "i686-pc-windows-msvc"
 ]
 
 
