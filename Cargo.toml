@@ -21,7 +21,10 @@ targets = [
 
 
 [dependencies]
+serde = { version = "1", features = ["derive"] }
 
+[dev-dependencies]
+serde_json = "1"
 
 [workspace.metadata.cargo-machete]
 ignored = []
